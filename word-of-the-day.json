@@ -1,8 +1,8 @@
 {
-  "word": "cachinnation",
-  "part_of_speech": "noun",
-  "definition": "Loud, uncontrolled, or excessive laughter, often considered inappropriate or hysterical in social contexts.",
-  "date": "2026-11-29",
+  "word": "hyperborean",
+  "part_of_speech": "adjective",
+  "definition": "Of or relating to the extreme north; in Greek mythology, pertaining to a mythical people said to dwell in perpetual bliss beyond the north wind.",
+  "date": "2026-11-30",
   "history": [
     "velleity",
     "liminal",
@@ -150,6 +150,7 @@
     "enantiodromia",
     "peregrination",
     "defenestration",
-    "cachinnation"
+    "cachinnation",
+    "hyperborean"
   ]
 }
