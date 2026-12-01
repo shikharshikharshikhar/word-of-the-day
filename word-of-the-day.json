@@ -1,8 +1,8 @@
 {
-  "word": "hyperborean",
-  "part_of_speech": "adjective",
-  "definition": "Of or relating to the extreme north; in Greek mythology, pertaining to a mythical people said to dwell in perpetual bliss beyond the north wind.",
-  "date": "2026-11-30",
+  "word": "aseity",
+  "part_of_speech": "noun",
+  "definition": "The quality of existing entirely by virtue of one's own nature, independent of any external cause; in theology and philosophy, the attribute of a being that is wholly self-existent and uncaused.",
+  "date": "2026-12-01",
   "history": [
     "velleity",
     "liminal",
@@ -151,6 +151,7 @@
     "peregrination",
     "defenestration",
     "cachinnation",
-    "hyperborean"
+    "hyperborean",
+    "aseity"
   ]
 }
