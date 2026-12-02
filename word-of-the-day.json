@@ -1,8 +1,8 @@
 {
-  "word": "aseity",
+  "word": "entelechy",
   "part_of_speech": "noun",
-  "definition": "The quality of existing entirely by virtue of one's own nature, independent of any external cause; in theology and philosophy, the attribute of a being that is wholly self-existent and uncaused.",
-  "date": "2026-12-01",
+  "definition": "In Aristotelian philosophy, the condition of a thing whose essence is fully realized; the vital force that drives an organism toward the complete actualization of its inherent potential.",
+  "date": "2026-12-02",
   "history": [
     "velleity",
     "liminal",
@@ -152,6 +152,7 @@
     "defenestration",
     "cachinnation",
     "hyperborean",
-    "aseity"
+    "aseity",
+    "entelechy"
   ]
 }
