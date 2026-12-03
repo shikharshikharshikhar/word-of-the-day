@@ -1,8 +1,8 @@
 {
-  "word": "entelechy",
-  "part_of_speech": "noun",
-  "definition": "In Aristotelian philosophy, the condition of a thing whose essence is fully realized; the vital force that drives an organism toward the complete actualization of its inherent potential.",
-  "date": "2026-12-02",
+  "word": "matutinal",
+  "part_of_speech": "adjective",
+  "definition": "Of, relating to, or occurring in the morning; characteristic of the early hours of the day, especially the quiet and liminal period just after dawn.",
+  "date": "2026-12-03",
   "history": [
     "velleity",
     "liminal",
@@ -153,6 +153,7 @@
     "cachinnation",
     "hyperborean",
     "aseity",
-    "entelechy"
+    "entelechy",
+    "matutinal"
   ]
 }
