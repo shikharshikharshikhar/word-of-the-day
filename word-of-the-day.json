@@ -1,8 +1,8 @@
 {
-  "word": "matutinal",
-  "part_of_speech": "adjective",
-  "definition": "Of, relating to, or occurring in the morning; characteristic of the early hours of the day, especially the quiet and liminal period just after dawn.",
-  "date": "2026-12-03",
+  "word": "agelast",
+  "part_of_speech": "noun",
+  "definition": "A person who never laughs; one who is wholly unresponsive to humor or amusement.",
+  "date": "2026-12-04",
   "history": [
     "velleity",
     "liminal",
@@ -154,6 +154,7 @@
     "hyperborean",
     "aseity",
     "entelechy",
-    "matutinal"
+    "matutinal",
+    "agelast"
   ]
 }
