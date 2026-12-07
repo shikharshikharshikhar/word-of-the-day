@@ -1,8 +1,8 @@
 {
-  "word": "skiamachy",
+  "word": "boustrophedon",
   "part_of_speech": "noun",
-  "definition": "A battle fought against shadows or imaginary enemies; futile conflict with phantoms of one's own creation.",
-  "date": "2026-12-06",
+  "definition": "An ancient method of writing in which lines run alternately from left to right and right to left, following the back-and-forth path of an ox plowing a field.",
+  "date": "2026-12-07",
   "history": [
     "velleity",
     "liminal",
@@ -157,6 +157,7 @@
     "matutinal",
     "agelast",
     "tacenda",
-    "skiamachy"
+    "skiamachy",
+    "boustrophedon"
   ]
 }
