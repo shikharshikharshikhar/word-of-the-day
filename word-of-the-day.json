@@ -1,8 +1,8 @@
 {
-  "word": "prestidigitation",
+  "word": "logodaedaly",
   "part_of_speech": "noun",
-  "definition": "The performance of seemingly magical feats through nimble sleight of hand; conjuring tricks executed with swift, dexterous fingers.",
-  "date": "2026-12-09",
+  "definition": "The skilful, inventive, or capricious use of words; verbal craftmanship as intricate and dexterous as the work of the mythological artisan Daedalus.",
+  "date": "2026-12-10",
   "history": [
     "velleity",
     "liminal",
@@ -160,6 +160,7 @@
     "skiamachy",
     "boustrophedon",
     "omphaloskepsis",
-    "prestidigitation"
+    "prestidigitation",
+    "logodaedaly"
   ]
 }
