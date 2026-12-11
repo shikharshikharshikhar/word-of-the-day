@@ -1,8 +1,8 @@
 {
-  "word": "logodaedaly",
-  "part_of_speech": "noun",
-  "definition": "The skilful, inventive, or capricious use of words; verbal craftmanship as intricate and dexterous as the work of the mythological artisan Daedalus.",
-  "date": "2026-12-10",
+  "word": "cimmerian",
+  "part_of_speech": "adjective",
+  "definition": "Profoundly dark and gloomy, evoking the mythological Cimmerian people believed to inhabit a sunless land at the edge of the world, beyond the reach of light.",
+  "date": "2026-12-11",
   "history": [
     "velleity",
     "liminal",
@@ -161,6 +161,7 @@
     "boustrophedon",
     "omphaloskepsis",
     "prestidigitation",
-    "logodaedaly"
+    "logodaedaly",
+    "cimmerian"
   ]
 }
