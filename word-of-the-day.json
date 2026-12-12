@@ -1,8 +1,8 @@
 {
-  "word": "cimmerian",
-  "part_of_speech": "adjective",
-  "definition": "Profoundly dark and gloomy, evoking the mythological Cimmerian people believed to inhabit a sunless land at the edge of the world, beyond the reach of light.",
-  "date": "2026-12-11",
+  "word": "obnubilate",
+  "part_of_speech": "verb",
+  "definition": "To cloud over, obscure, or darken something; to make dim or unclear, as when mist veils a landscape or confusion clouds the mind.",
+  "date": "2026-12-12",
   "history": [
     "velleity",
     "liminal",
@@ -162,6 +162,7 @@
     "omphaloskepsis",
     "prestidigitation",
     "logodaedaly",
-    "cimmerian"
+    "cimmerian",
+    "obnubilate"
   ]
 }
