@@ -1,8 +1,8 @@
 {
-  "word": "mundivagant",
-  "part_of_speech": "adjective",
-  "definition": "Wandering throughout the world; roaming or traveling over the face of the earth.",
-  "date": "2026-12-15",
+  "word": "plenilune",
+  "part_of_speech": "noun",
+  "definition": "The full moon, or the period of time during which the moon is full.",
+  "date": "2026-12-16",
   "history": [
     "velleity",
     "liminal",
@@ -166,6 +166,7 @@
     "obnubilate",
     "metempsychosis",
     "ouroboros",
-    "mundivagant"
+    "mundivagant",
+    "plenilune"
   ]
 }
