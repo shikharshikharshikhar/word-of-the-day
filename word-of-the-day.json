@@ -1,8 +1,8 @@
 {
-  "word": "plenilune",
-  "part_of_speech": "noun",
-  "definition": "The full moon, or the period of time during which the moon is full.",
-  "date": "2026-12-16",
+  "word": "mythopoeic",
+  "part_of_speech": "adjective",
+  "definition": "Of or relating to the making of myths; possessing the imaginative power to create or reshape myth through the weaving of narrative.",
+  "date": "2026-12-17",
   "history": [
     "velleity",
     "liminal",
@@ -167,6 +167,7 @@
     "metempsychosis",
     "ouroboros",
     "mundivagant",
-    "plenilune"
+    "plenilune",
+    "mythopoeic"
   ]
 }
