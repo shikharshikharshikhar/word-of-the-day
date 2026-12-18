@@ -1,8 +1,8 @@
 {
-  "word": "mythopoeic",
-  "part_of_speech": "adjective",
-  "definition": "Of or relating to the making of myths; possessing the imaginative power to create or reshape myth through the weaving of narrative.",
-  "date": "2026-12-17",
+  "word": "gnomon",
+  "part_of_speech": "noun",
+  "definition": "The raised part of a sundial that casts the shadow indicating the time; more broadly, a guide or indicator.",
+  "date": "2026-12-18",
   "history": [
     "velleity",
     "liminal",
@@ -168,6 +168,7 @@
     "ouroboros",
     "mundivagant",
     "plenilune",
-    "mythopoeic"
+    "mythopoeic",
+    "gnomon"
   ]
 }
