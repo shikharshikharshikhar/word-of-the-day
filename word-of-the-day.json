@@ -1,8 +1,8 @@
 {
-  "word": "gnomon",
-  "part_of_speech": "noun",
-  "definition": "The raised part of a sundial that casts the shadow indicating the time; more broadly, a guide or indicator.",
-  "date": "2026-12-18",
+  "word": "hebdomadal",
+  "part_of_speech": "adjective",
+  "definition": "Occurring, appearing, or done every week; weekly.",
+  "date": "2026-12-19",
   "history": [
     "velleity",
     "liminal",
@@ -169,6 +169,7 @@
     "mundivagant",
     "plenilune",
     "mythopoeic",
-    "gnomon"
+    "gnomon",
+    "hebdomadal"
   ]
 }
