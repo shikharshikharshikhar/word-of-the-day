@@ -1,8 +1,8 @@
 {
-  "word": "bibliopole",
-  "part_of_speech": "noun",
-  "definition": "A dealer in books, especially rare or collectible ones.",
-  "date": "2026-12-22",
+  "word": "sesquipedalian",
+  "part_of_speech": "adjective",
+  "definition": "Given to using long words; (of a word) having many syllables.",
+  "date": "2026-12-23",
   "history": [
     "velleity",
     "liminal",
@@ -173,6 +173,7 @@
     "hebdomadal",
     "inspissate",
     "opsimath",
-    "bibliopole"
+    "bibliopole",
+    "sesquipedalian"
   ]
 }
