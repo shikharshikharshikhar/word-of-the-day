@@ -1,8 +1,8 @@
 {
-  "word": "perendinate",
-  "part_of_speech": "verb",
-  "definition": "To put off until the day after tomorrow; to delay or procrastinate.",
-  "date": "2026-12-25",
+  "word": "ephemeron",
+  "part_of_speech": "noun",
+  "definition": "Something that lasts only a very short time; an insect, such as a mayfly, that lives for a single day.",
+  "date": "2026-12-26",
   "history": [
     "velleity",
     "liminal",
@@ -176,6 +176,7 @@
     "bibliopole",
     "sesquipedalian",
     "pellucid",
-    "perendinate"
+    "perendinate",
+    "ephemeron"
   ]
 }
