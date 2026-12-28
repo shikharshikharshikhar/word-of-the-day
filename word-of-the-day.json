@@ -1,8 +1,8 @@
 {
-  "word": "accismus",
-  "part_of_speech": "noun",
-  "definition": "A feigned disinterest in something one actually desires; a pretended refusal of what one wants.",
-  "date": "2026-12-27",
+  "word": "sough",
+  "part_of_speech": "verb",
+  "definition": "To make a soft, murmuring or sighing sound, as the wind moving through trees.",
+  "date": "2026-12-28",
   "history": [
     "velleity",
     "liminal",
@@ -178,6 +178,7 @@
     "pellucid",
     "perendinate",
     "ephemeron",
-    "accismus"
+    "accismus",
+    "sough"
   ]
 }
