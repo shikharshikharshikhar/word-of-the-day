@@ -1,8 +1,8 @@
 {
-  "word": "vermeil",
-  "part_of_speech": "noun",
-  "definition": "A brilliant orange-red or vivid scarlet color, also the name for gilded silver.",
-  "date": "2026-12-29",
+  "word": "hiemal",
+  "part_of_speech": "adjective",
+  "definition": "Relating to winter; wintry.",
+  "date": "2026-12-30",
   "history": [
     "velleity",
     "liminal",
@@ -180,6 +180,7 @@
     "ephemeron",
     "accismus",
     "sough",
-    "vermeil"
+    "vermeil",
+    "hiemal"
   ]
 }
