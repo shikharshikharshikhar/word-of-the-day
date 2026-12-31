@@ -1,8 +1,8 @@
 {
-  "word": "hiemal",
-  "part_of_speech": "adjective",
-  "definition": "Relating to winter; wintry.",
-  "date": "2026-12-30",
+  "word": "ensorcell",
+  "part_of_speech": "verb",
+  "definition": "To enchant or bewitch someone, as if by casting a spell.",
+  "date": "2026-12-31",
   "history": [
     "velleity",
     "liminal",
@@ -181,6 +181,7 @@
     "accismus",
     "sough",
     "vermeil",
-    "hiemal"
+    "hiemal",
+    "ensorcell"
   ]
 }
